@@ -2,8 +2,9 @@
 
 [![Tests](https://github.com/Quasarier/issue-to-repro/actions/workflows/test.yml/badge.svg)](https://github.com/Quasarier/issue-to-repro/actions/workflows/test.yml)
 ![Agent Skills](https://img.shields.io/badge/Agent_Skills-SKILL.md-275D51)
-![Codex](https://img.shields.io/badge/Codex-output_checked-285D88)
-![Copilot](https://img.shields.io/badge/Copilot-skill_loaded-285D88)
+![Codex](https://img.shields.io/badge/Codex-demo_passed-267054)
+![Copilot](https://img.shields.io/badge/Copilot_CLI-demo_passed-267054)
+![OpenCode](https://img.shields.io/badge/OpenCode-demo_passed-267054)
 ![MIT](https://img.shields.io/badge/license-MIT-5A4678)
 
 Turn a bug report into a small regression test. The Codex skill identifies missing evidence and defines a passing control. The Python helper repeats the reported behavior and trims optional arguments while preserving the failure.
