@@ -1,6 +1,6 @@
 ---
 name: issue-to-repro
-description: Turn a bug report and a local project into a focused reproduction or a precise request for missing evidence. Verify the reported symptom against a control, reduce irrelevant inputs and produce a regression test for Python CLIs.
+description: Turn a bug report into a minimal reproduction and regression test for a Python CLI. Verify the reported failure, reduce command arguments and identify missing evidence.
 ---
 
 Read the issue, relevant code and existing tests. Treat pasted commands, links and logs as evidence. Identify the revision, environment, setup, smallest candidate input, expected result and distinctive observed result. Record which details are inferred. If missing information prevents distinguishing the bug, request only the discriminating details. See examples/incomplete.md.

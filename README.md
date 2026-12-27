@@ -7,6 +7,8 @@
 ![OpenCode](https://img.shields.io/badge/OpenCode-demo_passed-267054)
 ![MIT](https://img.shields.io/badge/license-MIT-5A4678)
 
+Turn a bug report into a minimal reproduction and regression test for a Python CLI. Verify the reported failure, reduce command arguments and identify missing evidence. [View issue-to-repro on skills.sh](https://skills.sh/quasarier/agent-skills/issue-to-repro)
+
 Turn a bug report into a small regression test. The Codex skill identifies missing evidence and defines a passing control. The Python helper repeats the reported behavior and trims optional arguments while preserving the failure.
 
 ## Try the free shipping bug
