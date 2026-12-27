@@ -1,5 +1,11 @@
 # issue-to-repro
 
+[![Tests](https://github.com/Quasarier/issue-to-repro/actions/workflows/test.yml/badge.svg)](https://github.com/Quasarier/issue-to-repro/actions/workflows/test.yml)
+![Agent Skills](https://img.shields.io/badge/Agent_Skills-SKILL.md-275D51)
+![Codex](https://img.shields.io/badge/Codex-output_checked-285D88)
+![Copilot](https://img.shields.io/badge/Copilot-skill_loaded-285D88)
+![MIT](https://img.shields.io/badge/license-MIT-5A4678)
+
 Turn a bug report into a small regression test. The Codex skill identifies missing evidence and defines a passing control. The Python helper repeats the reported behavior and trims optional arguments while preserving the failure.
 
 ## Try the free shipping bug
@@ -17,15 +23,30 @@ python check_cart.py examples/cart/fixed
 
 The first command previews the case. The second reproduces the bug with just `--subtotal 50` and creates a new Python file. The third intentionally exits 1 with the wrong total. The fourth passes silently. Choose a new export filename on subsequent runs.
 
-## Install for Codex
+## Install
 
-Clone into your personal skills directory and start a fresh session.
+Run this from a project root with Git, Node.js 22+ and npm. It copies this skill into the project. Remove agent names you do not use. Review existing same-name folders before updating.
 
 ```sh
-git clone https://github.com/Quasarier/issue-to-repro.git ~/.agents/skills/issue-to-repro
+npx --yes skills@1.12.2 add Quasarier/agent-skills --skill issue-to-repro --agent codex claude-code github-copilot opencode --copy -y
 ```
 
-Try “Use $issue-to-repro on examples/search/issue.md and examples/search/buggy. Run the trusted sample, reduce the input, and check the exported test against examples/search/fixed.”
+For manual installation, copy the whole skill folder into the parent directory below. Start a new session in the project.
+
+| Agent | Project directory | How to use |
+| --- | --- | --- |
+| Codex | `.agents/skills/` | Type `$` and choose the skill. |
+| Claude Code | `.claude/skills/` | Enter `/issue-to-repro` followed by the task. |
+| GitHub Copilot CLI | `.agents/skills/` | Check `copilot skill list` and request the skill by name. |
+| OpenCode | `.agents/skills/` | Ask the agent to load the skill by name. |
+
+## Demo
+
+From the skill directory, ask “Minimize the trusted cart reproduction and check both versions.”
+
+**Sample result** · Only --subtotal 50 is needed to reproduce the wrong fee.
+
+[View all six skills and compatibility details](https://github.com/Quasarier/agent-skills#compatibility)
 
 ## What the samples demonstrate
 
