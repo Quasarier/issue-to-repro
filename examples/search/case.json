@@ -1,0 +1,43 @@
+{
+  "entry": "app.py",
+  "args": [
+    {
+      "tokens": [
+        "--ignore-case"
+      ],
+      "optional": false
+    },
+    {
+      "tokens": [
+        "--query",
+        "BLUE"
+      ],
+      "optional": true
+    },
+    {
+      "tokens": [
+        "--limit",
+        "10"
+      ],
+      "optional": true
+    }
+  ],
+  "expected": {
+    "exit": 0,
+    "stdout": "found\n"
+  },
+  "observed": {
+    "exit": 0,
+    "stdout": "missing\n"
+  },
+  "control": {
+    "args": [
+      "--query",
+      "blue"
+    ],
+    "expected": {
+      "exit": 0,
+      "stdout": "found\n"
+    }
+  }
+}

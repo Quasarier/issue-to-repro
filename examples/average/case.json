@@ -1,0 +1,31 @@
+{
+  "entry": "app.py",
+  "args": [
+    {
+      "tokens": [
+        "--label",
+        "daily"
+      ],
+      "optional": true
+    }
+  ],
+  "expected": {
+    "exit": 0,
+    "stdout": "0\n"
+  },
+  "observed": {
+    "exit": 1,
+    "stdout": "",
+    "stderr_suffix": "ZeroDivisionError: division by zero"
+  },
+  "control": {
+    "args": [
+      "2",
+      "4"
+    ],
+    "expected": {
+      "exit": 0,
+      "stdout": "3.0\n"
+    }
+  }
+}

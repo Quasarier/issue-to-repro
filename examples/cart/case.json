@@ -1,0 +1,44 @@
+{
+  "entry": "app.py",
+  "args": [
+    {
+      "tokens": [
+        "--region",
+        "US"
+      ],
+      "optional": true
+    },
+    {
+      "tokens": [
+        "--subtotal",
+        "50"
+      ],
+      "optional": true
+    },
+    {
+      "tokens": [
+        "--currency",
+        "USD"
+      ],
+      "optional": true
+    }
+  ],
+  "expected": {
+    "exit": 0,
+    "stdout": "50\n"
+  },
+  "observed": {
+    "exit": 0,
+    "stdout": "55\n"
+  },
+  "control": {
+    "args": [
+      "--subtotal",
+      "51"
+    ],
+    "expected": {
+      "exit": 0,
+      "stdout": "51\n"
+    }
+  }
+}
